@@ -1,0 +1,17 @@
+TRADER AI CHART - COMPILACION APK DESDE ANDROID (SIN PC)
+
+1. En Chrome abre https://github.com y crea una cuenta o inicia sesión.
+2. Pulsa + y crea un repositorio nuevo llamado trader-ai-chart. Selecciona Public para poder usar GitHub Actions gratis con mayor facilidad. No marques README, .gitignore ni licencia.
+3. Entra al repositorio. Pulsa Add file > Upload files.
+4. Descomprime este ZIP en el teléfono usando ZArchiver. Sube TODO el contenido de la carpeta TRADER_AI_Android_Cloud (incluida la carpeta oculta .github). Si el selector no muestra .github, activa mostrar archivos ocultos en el administrador de archivos.
+5. Confirma con Commit changes.
+6. En el repositorio abre Actions. Si GitHub pide habilitar workflows, acepta.
+7. Selecciona “Build TRADER AI Chart APK” y pulsa Run workflow > Run workflow.
+8. Espera a que termine en verde. Abre la ejecución completada y baja hasta Artifacts.
+9. Descarga “TRADER-AI-Chart-debug-APK”. Extrae el ZIP descargado y abre app-debug.apk.
+10. Si Android lo solicita, autoriza a Chrome o a Archivos a instalar aplicaciones desconocidas y vuelve a instalar.
+
+NOTAS:
+- Este es un APK de depuración para pruebas, no una versión firmada de publicación.
+- El proyecto web incluido es una demostración con datos simulados; no conecta todavía con Binance ni XM ni ejecuta operaciones reales.
+- Mantén el repositorio privado si no quieres que otras personas vean el código. En cuentas/planes gratuitos, GitHub Actions tiene límites de minutos para repositorios privados.
